@@ -1,0 +1,10 @@
+# Grundläggande beroenden
+requests==2.31.0
+pandas==2.2.0
+matplotlib==3.8.2
+seaborn==0.13.2
+openpyxl==3.1.2
+
+# För privat API (scb_private_api.py)
+pyOpenSSL==24.0.0
+python-dotenv==1.0.0

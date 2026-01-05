@@ -1,0 +1,1 @@
+/usr/bin/bash: line 1: SCB_CERT_PASSWORD=tXGhKvNB7SFJ: command not found

@@ -1,0 +1,113 @@
+
+
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Exempel</title>
+</head>
+<body>
+    <link type="text/css" href="/nv0101/v1/sokpavar/Areas/HelpPage/Content/HelpPage.css" rel="stylesheet" />
+    <header class="help-page">
+        <div class="content-wrapper">
+            <div class="float-left">
+                <h1>Exempel på anrop</h1>
+            </div>
+        </div>
+    </header>
+    <div id="body" class="help-page">
+        <section class="featured">
+            <div class="content-wrapper">
+                <p>
+                    Arbetsställen
+                </p>
+            </div>
+        </section>
+        <section class="content-wrapper main-content clear-fix">
+           <table class="help-page-table">
+               <thead>
+                   <tr>
+                       <th>Beskrivning</th>
+                       <th>Json</th>
+                   </tr>
+               </thead>
+               <tr>
+                   <td>Verksamma arbetsställen</td>
+                   <td>{"Arbetsställestatus":"1"}</td>
+               </tr>
+               <tr>
+                   <td>Besöksadresser som börjar på <i>has</i></td>
+                   <td>{"Arbetsställestatus":"1","variabler": [{"Varde1":"has","Varde2":"","Operator":"BorjarPa","Variabel":"Besöksadress"}]}</td>
+               </tr>   
+               <tr>
+                   <td>Besökspostort är <i>Örebro</i></td>
+                   <td>{"Arbetsställestatus":"1","variabler": [{"Varde1":"Örebro","Varde2":"","Operator":"ArLikaMed","Variabel":"Besökspostort"}]}</td>
+               </tr> 
+               <tr>
+                   <td>CfarNr är <i>nnnnnnnn</i></td>
+                   <td>{"Arbetsställestatus":"1","variabler": [{"Varde1":"nnnnnnnn","Varde2":"","Operator":"ArLikaMed","Variabel":"CFARnr"}]}</td>
+               </tr> 
+               <tr>
+                   <td>OrgNr (10 siffror) som börjar på <i>567</i></td>
+                   <td>{"Arbetsställestatus":"1","variabler": [{"Varde1":"567","Varde2":"","Operator":"BorjarPa","Variabel":"OrgNr (10 siffror)"}]}</td>
+               </tr> 
+               <tr>
+                   <td>OrgNr (12 siffror) som är <i>nnnnnnnnnnnn</i></td>
+                   <td>{"Arbetsställestatus":"1","variabler": [{"Varde1":"nnnnnnnnnnnn","Varde2":"","Operator":"ArLikaMed","Variabel":"OrgNr (12 siffror)"}]}</td>
+               </tr> 
+               <tr>
+                   <td>Postadress som börjar på <i>hass</i></td>
+                   <td>{"Arbetsställestatus":"1","variabler": [{"Varde1":"hass","Varde2":"","Operator":"BorjarPa","Variabel":"Postadress"}]}</td>
+               </tr>
+               <tr>
+                   <td>Postnr som är <i>70360</i></td>
+                   <td>{"Arbetsställestatus":"1","variabler": [{"Varde1":"70360","Varde2":"","Operator":"ArLikaMed","Variabel":"Postnr"}]}</td>
+               </tr>
+               <tr>
+                   <td>Postnr som är mellan <i>70360 och 70370</i></td>
+                   <td>{"Arbetsställestatus":"1","variabler": [{"Varde1":"70360","Varde2":"70370","Operator":"Mellan","Variabel":"Postnr"}]}</td>
+               </tr>
+               <tr>
+                   <td>Arbetsställen med startdatum från och med <i>20160101</i></td>
+                   <td>{"Arbetsställestatus":"1","variabler": [{"Varde1":"20160101","Varde2":"","Operator":"FranOchMed","Variabel":"Startdatum"}]}</td>
+               </tr> 
+               <tr>
+                   <td>Arbetsställen med slutdatum till och med <i>20000101</i></td>
+                   <td>{"Arbetsställestatus":"1","variabler": [{"Varde1":"20000101","Varde2":"","Operator":"TillOchMed","Variabel":"Slutdatum"}]}</td>
+               </tr>  
+               <tr>
+                   <td>Arbetsställen i företag som har juridisk form <i>22</i></td>
+                   <td>{"Arbetsställestatus":"Samtliga", "Kategorier":[{"Kategori": "Juridisk form","Kod": ["22"]}]}</td>
+               </tr>     
+               <tr>
+                   <td>Arbetsställen som har branschkoden <i>01131</i> i någon av bransch 1, bransch 2 och bransch 3</td>
+                   <td>{"Arbetsställestatus":"1", "Kategorier":[{"Kategori": "Bransch","Kod": ["01131"],"Branschniva":3}]}</td>
+               </tr>    
+               <tr>
+                   <td>Arbetsställen som har 10-19 anställda</td>
+                   <td>{"Arbetsställestatus":"1", "Kategorier":[{"Kategori": "Anställda","Kod": ["4"]}]}</td>
+               </tr> 
+               <tr>
+                   <td>Arbetsställen som har frånsagt sig reklam</td>
+                   <td>{"Arbetsställestatus":"1", "Kategorier":[{"Kategori": "Reklam","Kod": ["2"]}]}</td>
+               </tr>   
+               <tr>
+                   <td>Arbetsställen i Vallentuna och Österåker</td>
+                   <td>{"Arbetsställestatus":"1", "Kategorier":[{"Kategori": "Kommun","Kod": ["0115","0117"]}]}</td>
+               </tr> 
+               <tr>
+                   <td>Arbetsställen i Vallentuna och Österåker i företag som är Privat eller Publikt, ej börsnoterat och inom branscherna <i>02101 eller 02102</i> för bransch 1 och bransch 2</td>
+                   <td>{"Arbetsställestatus":"1", "Kategorier":[{"Kategori": "Kommun","Kod": ["0115","0117"]},{"Kategori": "Privat/publikt","Kod": ["10","20"]},{"Kategori": "Bransch","Kod": ["02101","02102"],"Branschniva" : 2}]}</td>
+               </tr>    
+               <tr>
+                   <td>OBS! Kräver köpta tilläggsgrupper. E-Post finns ej. Firma innehåller bokstaven 'a'. Rutkoordinat finns. Örebro- och Stockholms kommun. Privat, Publikt, ej börsnoterat eller Ej aktiebolag </td>
+                   <td>{"Arbetsställestatus":"1","variabler":[{"Varde1":"","Varde2":"","Operator":"FinnsInte","Variabel":"E-post"},{"Varde1":"a","Varde2":"","Operator":"Innehaller","Variabel":"Firma"},{"Varde1":"","Varde2":"","Operator":"Finns","Variabel":"Rutkoordinat"}],"Kategorier":[{"Kategori": "Kommun","Kod": ["1880","0180"]},{"Kategori": "Privat/publikt","Kod": ["0","10","20"]}]}</td>
+               </tr>                                                                                                         
+                          
+           </table>
+        </section>
+    </div>
+</body>
+</html>
